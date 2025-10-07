@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Pemesanan Tiket Wisata</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fdf6ec;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #f1ff76;
+    }
+
+    form {
+      width: 400px;
+      margin: auto;
+      border: 1px solid #77ff77;
+      padding: 15px;
+      border-radius: 5px;
+      background-color: #fff;
+    }
+
+    label {
+      display: inline-block;
+      width: 120px;
+      margin-bottom: 6px;
+    }
+
+    input[type="text"],
+    select,
+    textarea {
+      width: 200px;
+      border: 1px solid #77ff77;
+      padding: 4px;
+    }
+
+    input[type="submit"] {
+      background-color: #94fffd;
+      color: white;
+      border: none;
+      padding: 6px 12px;
+      cursor: pointer;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #0051b3;
+    }
+  </style>
+</head>
+<body>
+  <h1>Form Pemesanan Tiket Wisata</h1>
+
+  <form action="proses.php" method="post">
+    <p>
+      <label for="nama">Nama</label>
+      <input type="text" id="nama" name="nama">
+    </p>
+
+    <p>
+      <label for="destinasi">Destinasi</label>
+      <select id="destinasi" name="destinasi">
+        <option value="">-- Pilih --</option>
+        <option value="bali">Bali</option>
+        <option value="bromo">Bromo</option>
+        <option value="dieng">Dieng</option>
+      </select>
+    </p>
+
+    <p>
+      <label for="paket">Paket</label>
+      <select id="paket" name="paket[]" multiple size="3">
+        <option value="1hari">1 Hari</option>
+        <option value="2hari1malam">2 Hari 1 Malam</option>
+        <option value="3hari2malam">Keluarga</option>
+      </select>
+    </p>
+
+    <p>
+      <label for="alamat">Alamat</label>
+      <textarea id="alamat" name="alamat" rows="3" cols="20"></textarea>
+    </p>
+
+    <p>
+      <input type="submit" value="Pesan">
+    </p>
+  </form>
+
+</body>
+</html>
